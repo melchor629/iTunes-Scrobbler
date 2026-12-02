@@ -1,6 +1,8 @@
 # iTunes Scrobbler
 An alternative scrobbler for iTunes on macOS 10.12 or higher
 
+> LastFM put their API behind a subscription and this is a open source project with no donations. Sadly I am not able to keep working on this project :(
+
 ## Features
 
  - Scrobbles from iTunes
